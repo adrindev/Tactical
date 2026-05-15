@@ -1,0 +1,8 @@
+[gd_scene format=3 uid="uid://p0v3lpy1187g"]
+
+[ext_resource type="Script" uid="uid://hw6y7sp2gokx" path="res://Floor/floor.gd" id="1_ikgtf"]
+
+[node name="Floor" type="Node3D" unique_id=497644746]
+
+[node name="CSGBox3D" type="CSGBox3D" parent="." unique_id=458255357]
+script = ExtResource("1_ikgtf")

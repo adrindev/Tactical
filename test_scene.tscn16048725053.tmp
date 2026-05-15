@@ -1,0 +1,27 @@
+[gd_scene format=3 uid="uid://dffh2opdb2ski"]
+
+[ext_resource type="Script" uid="uid://3eugykkpeqy2" path="res://floorManager.gd" id="1_uhqqe"]
+[ext_resource type="PackedScene" uid="uid://p0v3lpy1187g" path="res://Floor/block.tscn" id="2_ia1lp"]
+
+[sub_resource type="GDScript" id="GDScript_uhqqe"]
+script/source = "extends CSGBox3D
+
+
+# Called when the node enters the scene tree for the first time.
+func _ready() -> void:
+	pass # Replace with function body.
+
+
+# Called every frame. 'delta' is the elapsed time since the previous frame.
+func _process(delta: float) -> void:
+	pass
+"
+
+[node name="TestScene" type="Node3D" unique_id=315648906]
+
+[node name="MovementGrid" type="Node3D" parent="." unique_id=428325245]
+script = ExtResource("1_uhqqe")
+block_scene = ExtResource("2_ia1lp")
+
+[node name="CSGBox3D" type="CSGBox3D" parent="MovementGrid" unique_id=1346035439]
+script = SubResource("GDScript_uhqqe")
